@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.bg-portfolio {
+  background: linear-gradient(135deg, #0d0d0d, #1c1c1c);
+}
+
+.navbar-brand img{
+    height: 40px;
+    width: 80px;
+    border-radius: 60%;
+    object-fit: contain;
+}
+.navbar-brand img:hover{
+    transition: 0.5s ease;
+    height: 80px;
+    width: 90px;
+}
+.navbar .navbar-nav .nav-item .nav-link{
+    font-size: 18px;
+    font-weight: 500;
+}
+.navbar .navbar-nav .nav-item .nav-link:hover{
+    transition: 0.5s ease;
+    font-size: 20px;
+}
+
+/* main section */
+.main{
+    background-image: url('../images/img1.png');    
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    min-height: 600px;
+}
+.main .card{
+    max-width: 900px;        /*optional: limits card width*/
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.0); /* white with 80% opacity */
+    border: none;            /* remove default border if you want */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    color: white;  
+}
+.main .card img{
+    /* height: auto;
+    width: 100%; */
+    border-radius: 50%;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+
+/* About section */
+.about{
+    text-align: center;
+    padding: 15px;
+}
+.about .about_h1{
+    display: inline-block;
+    border: 3px solid white;
+    padding: 5px 20px;
+    border-radius: 5px;
+}
+
+a button{
+    font-size: 16px;
+    font-weight: 500;
+    width: 170px;
+}
+ a button:hover{
+    transition: 0.5s;
+    width: 190px;
+    font-size: 19px ;
+    box-shadow: 0 4px 15px rgba(57, 56, 56, 0.2);
+}
+
+/* Skill Section */
+.skill{
+    text-align: center;
+    margin-top: 20px;
+    place-items: center;
+}
+.skill .skill_h1{
+    display: inline-block;
+    border: 3px solid white;
+    padding: 5px 20px;
+    border-radius: 5px;
+}
+.skill .card{
+
+    background-color: rgba(255, 255, 255, 0.0); /* white with 80% opacity */
+    border: none;            /* remove default border if you want */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    color: white;  
+    height: 150px;
+    width: 100px;
+}
+.skill .card img{
+    height: 100px;
+    width: 100%;
+}
+
+.skill .card:hover{
+    transition: 0.5s;
+    height: 170px;
+    width: 130px;
+    box-shadow: 0 4px 15px rgba(127, 122, 122, 0.2);
+}
+
+/* Contact Section */
+
+.contact{
+    text-align: center;
+}
+
+.contact .contact_h1{
+    display: inline-block;
+    border: 3px solid white;
+    padding: 5px 20px;
+    border-radius: 5px;
+}
+
+/* footer section */
+.foot a{
+    color: white;
+}
+
+
+
+/* --------------------------------------- About Page ------------------------------------------------------ */
+.about_body{
+    background-image:url('../images/about_back1.png') ;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.about_page{
+    text-align: center;
+    
+}
+.about_page .card{
+    text-align: justify;
+    background-color: rgba(255, 255, 255, 0.037); /* white with 80% opacity */
+    border: 3px solid black;            /* remove default border if you want */
+    box-shadow: 0 4px 15px rgba(103, 102, 102, 0.2);
+    color: white;  
+    transition: transform .2s;
+    max-width: 900px;
+}
+.about_page .card .vr{
+    margin-right: 5px;
+}
+.about_page .card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(173, 171, 171, 0.347);
+}
+
+/* -------------------Experience-------------------------- */
+
+.exp{
+    text-align: center;
+}
+.exp .card{
+    text-align: justify;
+    background-color: rgba(255, 255, 255, 0.0); /* white with 80% opacity */
+    border: 3px solid black;            /* remove default border if you want */
+    box-shadow: 0 4px 15px rgba(103, 102, 102, 0.2);
+    color: white;  
+    transition: transform .2s;
+    max-width: 900px;
+    margin: auto;
+}
+.exp .card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(204, 200, 200, 0.388);
+}
+.exp-img {
+    height: 200px;
+    width: 250px;
+    object-fit: contain;
+    border: 2px solid #555;
+    box-shadow: 0 4px 15px rgba(173, 171, 171, 0.347);
+    border-radius: 8px;
+    padding: 5px;
+}
+
+.exp .card .btn{
+    color: rgba(128, 126, 126, 0.888);
+    box-shadow: 0 4px 15px rgba(173, 171, 171, 0.347);
+}
+.exp .card .btn:hover{
+    border: 2px solid #555;
+}
+/* modal */
+
+.modal img{
+    height: auto;
+    width: 100%;
+}
+
+
+/* Contact */
+.alert-container {
+    position: fixed;
+    top: 0;
+    margin: auto;
+    max-width: 50%;
+    z-index: 1050; /* make sure it’s above other elements */
+}
+
+.contact .card{
+    text-align: justify;
+    background-color: rgba(255, 255, 255, 0.037); /* white with 80% opacity */
+    border: 3px solid black;            /* remove default border if you want */
+    box-shadow: 0 4px 15px rgba(103, 102, 102, 0.2);
+    color: white;  
+    transition: transform .2s;
+    max-width: 50%;
+    padding: 15px;
+}
+
+.contact .card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(173, 171, 171, 0.347);
+}

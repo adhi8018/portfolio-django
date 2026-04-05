@@ -1,0 +1,349 @@
+{% extends 'base.html'%}
+{%load static%}
+{% block content %}
+    <!-- About -->
+    <section class="about_page container">
+        <h1 class="mt-5 pt-5">About Me</h1>
+        <h5>Adhishri – MCA Student | Web Developer | Problem Solver</h5>
+        <div class="row mt-4 ">
+            <div class="col-md-7">
+                <div class="card ">
+                    <div class="card-body">
+                        <h5 class="card-title">🌱 My Journey</h5>
+                        <p class="">I'm Adhishri, an MCA student passionate about building scalable and
+                            user‑friendly web applications. My journey in computer science began during my undergraduate
+                            studies, where I discovered a love for programming, problem‑solving, and creating solutions
+                            that blend creativity with technical precision.
+                            <br>Currently pursuing my Master's degree, I’m expanding my expertise in web development,
+                            cloud computing, and artificial intelligence. I enjoy tackling complex challenges step by
+                            step, applying methodical debugging, and continuously learning about emerging technologies
+                            that shape the industry.
+                            <br>Beyond academics, I actively work on personal projects and internships to strengthen my
+                            skills and gain real‑world exposure. I’m particularly interested in developing applications
+                            that are deployment‑ready and provide meaningful solutions to real‑world problems, not just
+                            academic prototypes.
+                            <br>✨ With every project, I aim to grow as a developer, contribute to impactful solutions,
+                            and evolve with the ever‑changing tech landscape.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="card ">
+                    <div class="card-body">
+                        <h4 class="card-title">Education</h4>
+                        <div class="education hstack">
+                            <div class="vr"></div>
+                            <div>
+                                <h5>Master of Computer Applications (MCA)</h5>
+                                Chandigarh University Lucknow, Uttar Pradesh
+                                <p class="text-secondary">2025-2027</p>
+                                <p class="text-light">Focused on Data Structures, Advanced Programming, Web
+                                    Development, and
+                                    Software
+                                    Engineering.</p>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="education hstack mt-3">
+                            <div class="vr"></div>
+                            <div>
+                                <h5>BSc IT (Bachelor of Science in Information Technology)</h5>
+                                DAV College, Kanpur
+                                <p class="text-secondary">2022-2025</p>
+                                <p>Built a strong foundation in programming, databases, and problem‑solving
+                                    techniques.
+                                </p>
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+    </section>
+
+    <!-- Experience  -->
+    <section class="exp container">
+        <h3 class="mt-4">Experience</h3>
+        <div class="card  mt-4">
+            <div class="row ">
+                <div class="col-md-4 d-flex justify-content-center align-items-center">
+                    <img src="{%static 'main/images/exp/c3ihub.png'%}" class="img-fluid exp-img rounded-start"
+                        alt="...">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h5 class="card-title">Intern</h5>
+                        <b>Cryptocurrency Forensics Internship (C3iHub, IIT Kanpur)</b>
+                        <p class="text-secondary">Jan 2024 - Feb 2024</p>
+                        <ul>
+                            <li>Designed and implemented a CRUD API in Flask for secure data handling.</li>
+                            <li>Created company profiles to support investigative workflows</li>
+                            <li>Learned and applied Python, Flask, and MongoDB to build and manage web applications,
+                                while using Notion for documentation and project tracking to improve team collaboration.
+                            </li>
+                        </ul>
+                        <!-- Button trigger modal -->
+                        <button type="button" class="btn "
+                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;"
+                            data-bs-toggle="modal" data-bs-target="#c3ihubModal">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mt-4">
+            <div class="row ">
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h5 class="card-title">Apprenticeship</h5>
+                        <b>Indian Oil Corporation Limited (IOCL)</b>
+                        <p class="text-secondary">Feb 2024 - Feb 2025</p>
+                        <ul>
+                            <li>Maintained and updated enterprise records with high accuracy, ensuring compliance with
+                                organizational standards.</li>
+                            <li>Utilized SAP ERP to create and manage Purchase Orders (POs) and Internal Orders (IOs),
+                                supporting smooth operations.</li>
+                            <li>Entered and updated transactional data on IOCL’s internal site, improving workflow
+                                efficiency across departments.</li>
+                        </ul>
+                        <!-- Button trigger modal -->
+                        <button type="button" class="btn "
+                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;"
+                            data-bs-toggle="modal" data-bs-target="#ioclModal">
+                            View Certificate
+                        </button>
+
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex justify-content-center align-items-center">
+                    <img src="{%static 'main/images/exp/iocl_app.png'%}" class="img-fluid exp-img rounded-start"
+                        alt="...">
+                </div>
+            </div>
+        </div>
+        <hr>
+    </section>
+
+    <!-- Certificate -->
+    <section class="exp container" id="certificate_section">
+        <h3 class="mt-4">Certificate</h3>
+        <div class="card mt-4">
+            <div class="row ">
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h5 class="card-title">🎓 HackOphobia Hackathon 2026  </h5>
+                        <b>Issued by: Chandigarh University & CampusCrew (with Google Gemini, MLH, Unstop)</b>
+                        <p class="text-secondary">📅 Duration: 3 Hours (March 2026)</p>
+                        <ul>
+                            <li>🏆 Recognition: Shortlisted among Top 25 Participants</li>
+                            <li>Skills Gained: Rapid Problem-Solving | Creativity | Innovation Under Pressure</li>
+                            
+                        </ul>
+                        <!-- Button trigger modal -->
+                        <button type="button" class="btn "
+                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;"
+                            data-bs-toggle="modal" data-bs-target="#hackofobiaModal">
+                            View Certificate
+                        </button>
+
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex justify-content-center align-items-center">
+                    <img src="{%static 'main/images/cert/hackofobia.png'%}" class="img-fluid exp-img rounded-start"
+                        alt="...">
+                </div>
+            </div>
+        </div>
+        <div class="card  mt-4">
+            <div class="row ">
+                <div class="col-md-4 d-flex justify-content-center align-items-center">
+                    <img src="{%static 'main/images/cert/cloud.png'%}" class="img-fluid exp-img rounded-start"
+                        alt="...">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h5 class="card-title">☁️ Google Cloud Computing Certificate</h5>
+                        <b>Issued by: Google Cloud</b>
+                        <!-- <p class="text-secondary">8 Weeks (June 2023 - July 2023)</p> -->
+                        <p>Skills Gained: Cloud infrastructure, deployment, scalability, cloud services <br>
+                            <b>Additional Achievements:</b>
+                        <ul>
+                            <li>Earned 8 Google Cloud skill badges across different domains (e.g., compute, storage,
+                                networking, security). </li>
+                            <li>Verified public profile available for recruiters and peers: <a class="btn-link"
+                                    href="https://www.skills.google/public_profiles/088c16ea-ac51-4f98-8b99-073f8956ba83">View
+                                    Profile </a></li>
+                        </ul>
+                        </p>
+                        <!-- Button trigger modal -->
+                        <button type="button" class="btn "
+                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;"
+                            data-bs-toggle="modal" data-bs-target="#cloudModal">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card mt-4">
+            <div class="row ">
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h5 class="card-title">🤖 Generative AI Foundations Certificate</h5>
+                        <b>Issued by: upGrad in collaboration with Microsoft</b>
+                        <p class="text-secondary">Completion Date: 25 July 2025</p>
+                        <p>Skills Gained: Generative AI workflows, prompt design, automation, AI-powered problem solving</p>
+                        <!-- Button trigger modal -->
+                        <button type="button" class="btn "
+                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;"
+                            data-bs-toggle="modal" data-bs-target="#upgradModal">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex justify-content-center align-items-center">
+                    <img src="{%static 'main/images/cert/upgrad.png'%}" class="img-fluid exp-img rounded-start"
+                        alt="...">
+                </div>
+            </div>
+        </div>
+        <div class="card  mt-4">
+            <div class="row ">
+                <div class="col-md-4 d-flex justify-content-center align-items-center">
+                    <img src="{%static 'main/images/cert/cyber.png'%}" class="img-fluid exp-img rounded-start"
+                        alt="...">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h5 class="card-title">🎓Cybersecurity Skilling Program 2023</h5>
+                        <b>Issued by: IIT Kanpur & Department of Science & Technology</b>
+                        <p class="text-secondary">8 Weeks (June 2023 - July 2023)</p>
+                        <p>Grade: Excellent (Score: 100%) <br>
+                            Skills Gained: Cybersecurity fundamentals, threat analysis, secure systems
+                        </p>
+                        <!-- Button trigger modal -->
+                        <button type="button" class="btn "
+                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;"
+                            data-bs-toggle="modal" data-bs-target="#cyberModal">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <hr>
+    </section>
+
+
+    <!-- Modal--- C3ihub -->
+    <div class="modal fade modal-xl" id="c3ihubModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Cryptocurrency Forensics Internship (C3iHub, IIT
+                        Kanpur)
+                        Certificate</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="{%static 'main/images/exp/c3ihub.png'%}" alt="">
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Modal - IOCL-->
+    <div class="modal fade modal-lg" id="ioclModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Apprenticeship at Indian Oil Corporation Limited
+                        (IOCL) Certificate</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="{%static 'main/images/exp/iocl_app.png'%}" alt="">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+<!-- ----------------------Modal OF Certificate Section --------------------------------------------------------- -->
+
+<!--Modal for HackOphobia Hackathon 2026 -->
+ <div class="modal fade modal-md" id="hackofobiaModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">HackOphobia Hackathon 2026 </h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="{%static 'main/images/cert/hackofobia.png'%}" alt="">
+                </div>
+
+            </div>
+        </div>
+    </div>
+<!-- Modal --- Cloud-->
+    <div class="modal fade modal-md" id="cloudModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Google Cloud Computing Certificate</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="{%static 'main/images/cert/cloud.png'%}" alt="">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal --- upgrad-->
+    <div class="modal fade modal-lg" id="upgradModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Generative AI Foundations Certificate</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="{%static 'main/images/cert/upgrad.png'%}" alt="">
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Modal -------- cyber-->
+    <div class="modal fade modal-lg" id="cyberModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Cybersecurity Skilling Program 2023 Certificate</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="{%static 'main/images/cert/cyber.png'%}" alt="">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+{% endblock %}

@@ -1,0 +1,201 @@
+{% extends 'base.html'%}
+{% load static %}
+{% block content %}
+<!-- main section -->
+<section class="main">
+    <div class="card mx-auto p-5 container" style="width: 100%;">
+        <div class="row g-0">
+            <div class="col-md-8">
+                <div class="card-body mt-3 mt-md-5 ">
+                    <h1 class="card-title">Hi, I am <br> Adhishri Agarwal</h1>
+                    <p class="card-text">Tech Innovator | MCA Student | Aspiring Full-Stack Developer & AI
+                        Enthusiast</p>
+                    <p class="card-text"><small class="text-body-secondary">
+                        <a class="m-3" href="https://www.linkedin.com/in/adhishri-agarwal/"><i
+                                    class="fa-brands fa-square-linkedin fa-xl"></i></a>
+                        <a class="m-3" href="https://github.com/adhi8018"><i class="fa-brands fa-square-github fa-xl"></i></a>
+                <a class="m-3" href="mailto:adhishriagarwal@gmail.com"><i class="fa-solid fa-envelope-circle-check fa-xl"></i></a></small></p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <img src="{% static 'main/images/card.jpeg'%}" class="img-fluid rounded-start" alt="...">
+            </div>
+        </div>
+    </div>
+</section>
+<!-- About  -->
+<section class="about container mt-1">
+    <h1 class="about_h1">About Me</h1>
+    <p>I’m Adhishri Agarwal, an MCA student passionate about building scalable, user-friendly applications.
+        With experience in Python, React, Django, and cloud technologies, I focus on turning ideas into impactful
+        solutions.
+        I blend creativity with precision, always learning and experimenting to push boundaries in software
+        development.
+        <br><b>✨ Explore my journey, skills, and experience.✨</b>
+
+
+    </p>
+    <a href="{%url 'about'%}"><button type="button about_btn" class="btn btn-dark">Explore</button></a>
+    <hr>
+</section>
+
+<!-- Skill -->
+<section class="skill container">
+    <h1 class="skill_h1">Skills</h1>
+    <p>From backend logic to frontend finesse, I work with tools like Python, Django, React, and SQL to build
+        robust, user-friendly systems. My skillset is constantly evolving with cloud computing and AI, and I love
+        exploring new technologies that push boundaries.
+    </p>
+    <h4 class="mt-4">Using Now</h4>
+    <div class="row ">
+        <div class="col m-3">
+            <div class="card ">
+                <img src="{%static 'main/images/about_card/python.png'%}" class="card-img-top" alt="...">
+                <h5>Python</h5>
+            </div>
+        </div>
+        <div class="col m-3">
+            <div class="card">
+                <img src="{%static 'main/images/about_card/html.png'%}" class="card-img-top" alt="...">
+                <h5>HTML</h5>
+            </div>
+        </div>
+        <div class="col m-3">
+            <div class="card">
+                <img src="{%static 'main/images/about_card/css.png'%}" class="card-img-top" alt="...">
+                <h5>CSS3</h5>
+            </div>
+        </div>
+        <div class="col m-3">
+            <div class="card">
+                <img src="{%static 'main/images/about_card/js.png'%}" class="card-img-top" alt="...">
+                <h5>JS</h5>
+            </div>
+        </div>
+        <div class="col m-3 ">
+            <div class="card">
+                <img src="{%static 'main/images/about_card/git.png'%}" class="card-img-top" alt="...">
+                <h5>Git</h5>
+            </div>
+        </div>
+    </div>
+    <h4 class="mt-4">Learning Now</h4>
+    <div class="row ">
+        <div class="col m-3">
+            <div class="card ">
+                <img src="{%static 'main/images/about_card/node.png'%}" class="card-img-top" alt="...">
+                <h5>Node JS</h5>
+            </div>
+        </div>
+        <div class="col m-3">
+            <div class="card">
+                <img src="{%static 'main/images/about_card/ai.png'%}" class="card-img-top" alt="...">
+                <h5>AI</h5>
+            </div>
+        </div>
+
+        <div class="col m-3">
+            <div class="card">
+                <img src="{%static 'main/images/about_card/java.png'%}" class="card-img-top" alt="...">
+                <h5>Java</h5>
+            </div>
+        </div>
+    </div>
+
+    <p>✨ Explore the tools that power my projects.✨ </p>
+    <a href="{%url 'skill'%}"><button type="button about_btn" class="btn btn-dark">Explore</button></a>
+    <hr style=" width: 100%;">
+</section>
+
+
+<!-- Contact  -->
+
+
+<section class="contact container mt-5" id="contact">
+    <h1 class="contact_h1">Contact</h1>
+    <p>Let’s connect! Whether it’s a collaboration, opportunity, or just a tech chat—I’m always open to meaningful
+        conversations.
+        <br>✨ Reach out and let’s build something amazing together.✨
+    </p>
+    <!-- <a href="{%url 'home'%}"><button type="button about_btn" class="btn btn-dark">Explore</button></a> -->
+
+    <div class="card container mt-4">
+        <div class="row ">
+            <div class="col  ">
+                <form class=" row  " method="post">
+                    {% csrf_token %}
+                    <div class="mb-3 ">
+                        <label for="validationCustom01" class="form-label">Name</label>
+                        <input type="text" name="name" class="form-control" id="validationCustom01"
+                            placeholder="Your Name " required>
+                        <div class="valid-feedback">
+                            Looks good!
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="phoneNumber" class="form-label">Contact No.</label>
+                        <input type="tel" name="phone" class="form-control" id="phoneNumber"
+                            aria-describedby="phoneHelp" placeholder="e.g., (123) 456-7890" required>
+                        <div id="phoneHelp" class="form-text">We'll never share your number with anyone else.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                        <input type="email" name="mail" class="form-control" id="exampleFormControlInput1"
+                            placeholder="name@example.com" required>
+                        <div class="invalid-feedback">
+                            Please enter a correct mail.
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="validationTextarea" class="form-label">Message</label>
+                        <textarea class="form-control" name="mess" id="validationTextarea"
+                            placeholder="Please enter a message in the textarea" required></textarea>
+                        <div class="invalid-feedback">
+                            Please enter a message in the textarea.
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <button class="btn btn-dark" type="submit">Send</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    {% if messages %}
+    <div class="alert-container mt-3 container ">
+        {% for message in messages %}
+        <div class="alert alert-success alert-dismissible fade show " role="alert">
+            {{ message }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+
+    <div class="card container mt-4" style="text-align: center;">
+        <h3>Connect with Me</h3>
+        <div class="row  mb-3 mt-3 ">
+
+            <div class="col-md-4 ">
+                <a class="m-3 " href="https://www.linkedin.com/in/adhishri-agarwal/"><i
+                        class="fa-brands fa-square-linkedin fa-xl"></i></a>
+            </div>
+            <div class="col-md-4  ">
+                <a class="m-3" href=""><i class="fa-brands fa-square-github fa-xl"></i></a>
+            </div>
+            <div class="col-md-4  ">
+                <a class="m-3" href="mailto:adhishriagarwal@gmail.com"><i
+                        class="fa-solid fa-envelope-circle-check fa-xl"></i></a>
+            </div>
+        </div>
+    </div>
+    <hr>
+</section>
+
+
+
+
+{% endblock %}

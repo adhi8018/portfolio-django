@@ -1,0 +1,67 @@
+{% extends 'base.html'%}
+{%load static%}
+{% block content %}
+
+<h1 class="contact">
+    Contact Us
+</h1>
+<form class=" row g-3 " method="post" >
+    {% csrf_token %}
+<div class="mb-3 ">
+     <label for="validationCustom01" class="form-label">Name</label>
+    <input type="text" name="name" class="form-control" id="validationCustom01" value="Your Name " required>
+    <div class="valid-feedback">
+      Looks good!
+    </div>
+</div>
+<div class="mb-3">
+    <label for="phoneNumber" class="form-label">Contact No.</label>
+  <input type="tel" name="phone" class="form-control" id="phoneNumber" aria-describedby="phoneHelp" placeholder="e.g., (123) 456-7890" required>
+    <div id="phoneHelp" class="form-text">We'll never share your number with anyone else.</div>
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+  <input type="email" name="mail" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com" required>
+  <div class="invalid-feedback">
+      Please enter a correct mail.
+    </div>
+</div>
+<div class="mb-3">
+    <label for="validationTextarea" class="form-label">Textarea</label>
+    <textarea class="form-control" name="mess" id="validationTextarea" placeholder="Required example textarea" required></textarea>
+    <div class="invalid-feedback">
+      Please enter a message in the textarea.
+    </div>
+  </div>
+<div class="col-12">
+    <button class="btn btn-primary" type="submit" >Submit form</button>
+  </div>
+</form>
+
+<!-- Modal HTML -->
+<div class="modal fade" id="thankModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Thank You!</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>Your message has been received. We will contact you soon!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal trigger JS -->
+{% if modal_show %}
+<script>
+  var myModal = new bootstrap.Modal(document.getElementById('thankModal'));
+  myModal.show();
+</script>
+{% endif %}
+
+{% endblock %}
